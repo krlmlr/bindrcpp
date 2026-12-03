@@ -1,5 +1,12 @@
 <!-- NEWS.md is maintained by https://fledge.cynkra.com, contributors should not edit this file -->
 
+# bindrcpp 0.2.4.9026 (2026-12-03)
+
+## Chore
+
+- Auto-update from GitHub Actions (#103).
+
+
 # bindrcpp 0.2.4.9025 (2026-11-27)
 
 ## Chore
