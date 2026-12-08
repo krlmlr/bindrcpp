@@ -1,3 +1,5 @@
 template:
   params:
     bootswatch: flatly # https://bootswatch.com/flatly/
+news:
+  cran_dates: false
