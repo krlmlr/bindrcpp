@@ -41,7 +41,6 @@ It is explicitly not trying to:
 - Create writable bindings; as in bindr, assigning to one raises an error.
 - Offer an interface without Rcpp.
   Callbacks, payloads, and return values are Rcpp types throughout, and the package both imports and links to Rcpp.
-- Move beyond the interface it has: since 0.2.2 in 2018, NEWS.md records compatibility and build fixes, not new features.
 
 ## Installation
 
