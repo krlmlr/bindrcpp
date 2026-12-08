@@ -72,6 +72,23 @@
 <p>It’s easy to create active bindings in R via <a href="https://www.rdocumentation.org/packages/base/versions/3.3.1/topics/bindenv" class="external-link"><code>makeActiveBinding()</code></a>. This package faciliates the creation of active bindings that link back to C++ code. It provides an interface that allows binding several identifiers in an environment to the same C++ function, which is then called with the name (and a payload) as argument.</p>
 <p>It is recommended to use the newer <code>_wrapped</code> functions that support passing an arbitrary <code>Rcpp::List</code> as payload. This allows to store an <code>Rcpp::XPtr</code> to a C++ object in that list. The <code>XPtr</code> then will be released when the payload is garbage-collected, and the C++ object will be destroyed.</p>
 <div class="section level2">
+<h2 id="goals-and-non-goals">Goals and non-goals<a class="anchor" aria-label="anchor" href="#goals-and-non-goals"></a>
+</h2>
+<p>bindrcpp aims to:</p>
+<ul>
+<li>Give C++ code the parametrized active bindings bindr gives R code: an environment whose names each call one C++ function with the name of the binding and a payload.</li>
+<li>Be linked against from another package: <code>LinkingTo: bindrcpp</code> and <code>#include &lt;bindrcpp.h&gt;</code> expose <code>create_env_string()</code>, <code>create_env_symbol()</code>, <code>populate_env_string()</code> and <code>populate_env_symbol()</code>.</li>
+<li>Hand the binding name to the callback in whichever form suits it, <code>Rcpp::String</code> or <code>Rcpp::Symbol</code>.</li>
+<li>Let the payload carry ownership: the <code>_wrapped</code> functions take an <code>Rcpp::List</code>, so an <code>XPtr</code> placed in it destroys its C++ object once the payload is collected.</li>
+</ul>
+<p>It is explicitly not trying to:</p>
+<ul>
+<li>Re-implement the R interface. <a href="https://krlmlr.github.io/bindr/reference/create_env.html" class="external-link"><code>create_env()</code></a> and <a href="https://krlmlr.github.io/bindr/reference/create_env.html" class="external-link"><code>populate_env()</code></a> are re-exported from bindr unchanged.</li>
+<li>Create writable bindings; as in bindr, assigning to one raises an error.</li>
+<li>Offer an interface without Rcpp. Callbacks, payloads, and return values are Rcpp types throughout, and the package both imports and links to Rcpp.</li>
+</ul>
+</div>
+<div class="section level2">
 <h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>
 </h2>
 <p>You can install bindrcpp from github with:</p>
