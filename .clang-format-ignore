@@ -1,1 +1,3 @@
 src/RcppExports.cpp
+inst/include/bindrcpp.h
+inst/include/bindrcpp_RcppExports.h
