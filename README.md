@@ -8,8 +8,7 @@
 <!-- badges: start -->
 
 [![R-CMD-check](https://github.com/krlmlr/bindrcpp/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/krlmlr/bindrcpp/actions/workflows/R-CMD-check.yaml)
-[![AppVeyor Build Status](https://ci.appveyor.com/api/projects/status/github/krlmlr/bindrcpp?branch=master&svg=true)](https://ci.appveyor.com/project/krlmlr/bindrcpp)
-[![CRAN_Status_Badge](http://www.r-pkg.org/badges/version/bindrcpp)](https://cran.r-project.org/package=bindrcpp)
+[![CRAN_Status_Badge](https://www.r-pkg.org/badges/version/bindrcpp)](https://cran.r-project.org/package=bindrcpp)
 <!-- badges: end -->
 
 It's easy to create active bindings in R via [`makeActiveBinding()`](https://www.rdocumentation.org/packages/base/versions/3.3.1/topics/bindenv).
