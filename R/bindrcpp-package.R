@@ -9,7 +9,7 @@
 #' - `populate_env_string()` and `populate_env_symbol()` populate an existing environment instead of creating a new one.
 "_PACKAGE"
 
-#' @useDynLib bindrcpp
+#' @useDynLib bindrcpp, .registration = TRUE
 #' @importFrom Rcpp sourceCpp
 #' @importFrom bindr create_env populate_env
 NULL

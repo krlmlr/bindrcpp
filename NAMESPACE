@@ -7,4 +7,4 @@ importFrom(bindr,
   create_env,
   populate_env
 )
-useDynLib(bindrcpp)
+useDynLib(bindrcpp, .registration = TRUE)
