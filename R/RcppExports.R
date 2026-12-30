@@ -2,26 +2,26 @@
 # Generator token: 10BE3573-1514-4C36-9D1C-5A225CD40393
 
 callback_string_typed <- function(name, fun, payload) {
-    .Call('_bindrcpp_callback_string_typed', PACKAGE = 'bindrcpp', name, fun, payload)
+    .Call(`_bindrcpp_callback_string_typed`, name, fun, payload)
 }
 
 callback_symbol_typed <- function(name, fun, payload) {
-    .Call('_bindrcpp_callback_symbol_typed', PACKAGE = 'bindrcpp', name, fun, payload)
+    .Call(`_bindrcpp_callback_symbol_typed`, name, fun, payload)
 }
 
 callback_string_wrapped <- function(name, fun, payload) {
-    .Call('_bindrcpp_callback_string_wrapped', PACKAGE = 'bindrcpp', name, fun, payload)
+    .Call(`_bindrcpp_callback_string_wrapped`, name, fun, payload)
 }
 
 callback_symbol_wrapped <- function(name, fun, payload) {
-    .Call('_bindrcpp_callback_symbol_wrapped', PACKAGE = 'bindrcpp', name, fun, payload)
+    .Call(`_bindrcpp_callback_symbol_wrapped`, name, fun, payload)
 }
 
 do_test_create_environment <- function(names, xform, parent) {
-    .Call('_bindrcpp_do_test_create_environment', PACKAGE = 'bindrcpp', names, xform, parent)
+    .Call(`_bindrcpp_do_test_create_environment`, names, xform, parent)
 }
 
 # Register entry points for exported C++ functions
 methods::setLoadAction(function(ns) {
-    .Call('_bindrcpp_RcppExport_registerCCallable', PACKAGE = 'bindrcpp')
+    .Call(`_bindrcpp_RcppExport_registerCCallable`)
 })
